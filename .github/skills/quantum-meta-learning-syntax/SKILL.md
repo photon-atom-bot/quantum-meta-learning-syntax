@@ -18,3 +18,11 @@ This repository is a consumer of a reusable syntax validator for Q# meta-learnin
 ## Boundaries
 
 Do not imply that a successful syntax check demonstrates correct quantum behavior, performance, Azure Quantum compatibility, or hardware execution. Do not claim the reusable suite version or workflow has passed Actions unless you actually verify that run. Treat `@main` as provisional when the checked-in README says so; do not silently promote it to a stable release reference. The npm package associated with this repository is `@alexandrepedrosaai/quantum-meta-learning-syntax`; do not assume registry publication or package APIs without checking repository evidence.
+
+## Zenith Training and Brainwave Inference Context
+
+- Perform model training locally in the configured Zenith environment. Project Brainwave is an FPGA target for inference with an already-trained model; it is not a training accelerator.
+- Keep training, model conversion/compatibility, and inference/deployment as separate stages. Treat Brainwave as a possible inference destination only after training has produced an identified artifact.
+- Do not assume a Zenith runner, hardware details, commands, data or artifact paths, resource limits, Brainwave model format, compiler/runtime, endpoint, service, or credentials. Follow only configuration documented in the project or explicitly supplied by the user; identify missing requirements instead of guessing.
+- Do not start or resume training, consume compute, incur costs, deploy, or invoke inference unless explicitly requested and the relevant authorized configuration is available. Do not claim target compatibility or successful execution without validation evidence.
+- Protect datasets, checkpoints, model artifacts, and credentials; keep them in authorized locations, preserve existing outputs, and respect applicable data/model licenses and approvals.
